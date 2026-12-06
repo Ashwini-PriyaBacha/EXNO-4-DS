@@ -223,7 +223,7 @@ print("\nModel Accuracy (Embedded Method):", accuracy_score(y_test, y_pred))
 
    Thus the Feature Scaling and selection Executed successfully.
 
-#Summary:
+# Summary:
 
 In this experiment, we performed feature scaling and feature selection using Python. We implemented Standard Scaler, Min-Max Scaler, MaxAbs Scaler and Robust Scaler to normalize numerical data. We also applied feature selection techniques such as Filter Method (Chi-Square and ANOVA), Wrapper Method (RFE) and Embedded Method (Random Forest) to identify the most important features. Finally, we trained a Random Forest model and evaluated its accuracy.
 
